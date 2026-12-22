@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>แล็บจำลอง: โพรเจกไทล์ – PhysicsGo</title>
+  <meta name="description" content="แล็บจำลองการเคลื่อนที่แบบโพรเจกไทล์ ปรับมุมยิง ความเร็วต้น และแรงโน้มถ่วง แล้วดูผลทันที">
+  <meta name="theme-color" content="#5B4BFF">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E⚛️%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">ข้ามไปยังเนื้อหา</a>
+  <div class="scrim"></div>
+  <div class="app">
+    <aside class="sidebar" id="sidebar" aria-label="เมนูแอป">
+      <a class="logo" href="index.html"><span class="mark" aria-hidden="true">⚛️</span>PhysicsGo</a>
+      <a class="side-link" href="dashboard.html"><span aria-hidden="true">🏠</span>แดชบอร์ด</a>
+      <a class="side-link" href="lesson.html"><span aria-hidden="true">📚</span>บทเรียน</a>
+      <a class="side-link" href="lab.html" aria-current="page"><span aria-hidden="true">🧪</span>แล็บจำลอง</a>
+      <a class="side-link" href="#"><span aria-hidden="true">📝</span>ควิซ</a>
+      <a class="side-link" href="#"><span aria-hidden="true">🏆</span>อันดับ</a>
+      <div class="user-card"><span class="avatar" aria-hidden="true">😎</span><div><strong>มิ้นท์</strong><span>เลเวล 5 · ม.5</span></div></div>
+    </aside>
+
+    <div>
+      <div class="app-topbar">
+        <button class="menu-btn" type="button" data-drawer-toggle aria-label="เปิดเมนู" aria-expanded="false" aria-controls="sidebar" style="display:inline-grid;place-items:center">☰</button>
+        <a class="logo" href="index.html"><span class="mark" aria-hidden="true">⚛️</span>PhysicsGo</a>
+        <span class="spacer"></span>
+        <span class="chip chip-orange"><span aria-hidden="true">🔥</span>7</span>
+      </div>
+
+      <main class="app-main" id="main">
+        <header class="page-head">
+          <div class="titles">
+            <h1>แล็บจำลอง: โพรเจกไทล์</h1>
+            <p>ปรับค่าแล้วกด “ยิง” เพื่อดูวิถีการเคลื่อนที่</p>
+          </div>
+          <div class="chips"><span class="chip chip-orange"><span aria-hidden="true">🔥</span>7 วัน</span><span class="chip chip-sun"><span aria-hidden="true">⚡</span>1,240 XP</span></div>
+        </header>
+
+        <div class="lab-grid">
+          <section class="card canvas-card" aria-labelledby="sim-title">
+            <div class="canvas-head"><h2 id="sim-title">การเคลื่อนที่แบบโพรเจกไทล์</h2><span class="chip chip-primary"><span aria-hidden="true">🎯</span>ตัวอย่าง</span></div>
+            <canvas id="sim" role="img" aria-label="แผนภาพวิถีกระสุน แสดงปืนใหญ่ เส้นวิถีประ และลูกบอล อัปเดตตามค่าที่ตั้ง"></canvas>
+          </section>
+
+          <section class="card controls" aria-labelledby="ctl-title">
+            <h2 id="ctl-title">ตั้งค่าการยิง</h2>
+            <div class="field">
+              <div class="top"><label for="angle">มุมยิง (θ)</label><output id="angle-out" for="angle">45°</output></div>
+              <input id="angle" type="range" min="5" max="85" step="1" value="45">
+            </div>
+            <div class="field v">
+              <div class="top"><label for="v0">ความเร็วต้น (v₀)</label><output id="v0-out" for="v0">20 m/s</output></div>
+              <input id="v0" type="range" min="5" max="30" step="1" value="20">
+            </div>
+            <div class="field g">
+              <div class="top"><label for="g">แรงโน้มถ่วง (g)</label><output id="g-out" for="g">9.8 m/s²</output></div>
+              <input id="g" type="range" min="1.6" max="20" step="0.1" value="9.8">
+            </div>
+            <div class="results" aria-live="polite">
+              <div class="bg-primary-soft"><span>ไกลสุด</span><strong id="res-r" style="color:var(--primary)">40.8 m</strong></div>
+              <div class="bg-cyan-soft"><span>สูงสุด</span><strong id="res-h">10.2 m</strong></div>
+              <div class="bg-sun-soft"><span>เวลา</span><strong id="res-t">2.9 s</strong></div>
+            </div>
+            <div class="btn-row">
+              <button class="btn btn-soft" id="reset" type="button">↺ รีเซ็ต</button>
+              <button class="btn btn-primary" id="fire" type="button">▶ ยิง!</button>
+            </div>
+          </section>
+        </div>
+
+        <section class="formulas" aria-labelledby="f-title">
+          <h2 id="f-title">สูตรที่ใช้ในแล็บนี้</h2>
+          <div class="formula-row">
+            <div><small>ระยะไกลสุด</small><strong>R = v₀² sin 2θ / g</strong><span id="calc-r">= 400 × 1.00 / 9.8 = 40.8 m</span></div>
+            <div><small>ความสูงสูงสุด</small><strong>H = v₀² sin² θ / 2g</strong><span id="calc-h">= 400 × 0.50 / 19.6 = 10.2 m</span></div>
+            <div><small>เวลาในอากาศ</small><strong>T = 2 v₀ sin θ / g</strong><span id="calc-t">= 2 × 20 × 0.707 / 9.8 = 2.9 s</span></div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

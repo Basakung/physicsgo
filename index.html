@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PhysicsGo – เรียนฟิสิกส์ ม.ปลาย ให้สนุกกว่าเดิม</title>
+  <meta name="description" content="บทเรียนฟิสิกส์ ม.4–ม.6 สั้น ๆ 5 นาที พร้อมแล็บจำลองและควิซสไตล์เกม สะสม XP เก็บสตรีค และปลดล็อกเหรียญ">
+  <meta name="theme-color" content="#1E1A5F">
+  <meta property="og:title" content="PhysicsGo – เรียนฟิสิกส์ให้สนุกกว่าเดิม">
+  <meta property="og:description" content="บทเรียนสั้น แล็บจำลอง และควิซสไตล์เกมสำหรับนักเรียน ม.ปลาย">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E⚛️%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">ข้ามไปยังเนื้อหา</a>
+
+  <header class="site-header">
+    <div class="nav">
+      <a class="logo" href="index.html" aria-label="PhysicsGo หน้าแรก"><span class="mark" aria-hidden="true">⚛️</span>PhysicsGo</a>
+      <nav class="nav-links" id="site-nav" aria-label="เมนูหลัก">
+        <a href="index.html" aria-current="page">หน้าหลัก</a>
+        <a href="lesson.html">บทเรียน</a>
+        <a href="lab.html">แล็บจำลอง</a>
+        <a href="dashboard.html" class="hide-md">ควิซ</a>
+      </nav>
+      <a class="btn btn-primary btn-sm nav-cta" href="dashboard.html">เริ่มเรียนฟรี</a>
+      <button class="menu-btn" type="button" aria-label="เปิดเมนู" aria-expanded="false" aria-controls="site-nav">☰</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div>
+        <span class="tag">ฟิสิกส์ ม.4 – ม.6 · เรียนฟรีได้ทุกวัน</span>
+        <h1 id="hero-title">เรียนฟิสิกส์<br>ให้สนุกกว่าเดิม</h1>
+        <p class="lead">บทเรียนสั้น ๆ 5 นาที พร้อมแล็บจำลองและควิซสไตล์เกม สะสม XP เก็บสตรีค และปลดล็อกเหรียญไปพร้อมกัน</p>
+        <div class="hero-actions">
+          <a class="btn btn-sun" href="dashboard.html">เริ่มเรียนฟรี</a>
+          <a class="btn btn-ghost" href="lab.html">ดูตัวอย่างแล็บ</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>10,000+</strong><span>นักเรียน</span></div>
+          <div><strong>120</strong><span>บทเรียน</span></div>
+          <div><strong>4.8 ★</strong><span>คะแนนรีวิว</span></div>
+        </div>
+      </div>
+      <svg class="orb" viewBox="0 0 350 350" role="img" aria-label="ภาพอะตอมโคจรพร้อมสูตรฟิสิกส์ F = ma, E = mc² และ v = u + at">
+        <circle cx="175" cy="175" r="150" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="1.5"/>
+        <circle cx="175" cy="175" r="100" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="1.5"/>
+        <circle cx="175" cy="175" r="85" fill="#5B4BFF" fill-opacity=".35"/>
+        <circle cx="175" cy="175" r="55" fill="#5B4BFF"/>
+        <text x="175" y="192" text-anchor="middle" font-size="46">⚛️</text>
+        <circle cx="281" cy="69" r="22" fill="#FFC83D"/>
+        <circle cx="81" cy="209" r="14" fill="#22D3EE"/>
+        <circle cx="165" cy="315" r="10" fill="#FF5C8A"/>
+        <g font-size="14" font-weight="600" fill="#fff">
+          <rect x="0" y="30" width="78" height="34" rx="17" fill="#fff" fill-opacity=".14"/><text x="39" y="52" text-anchor="middle">F = ma</text>
+          <rect x="250" y="150" width="96" height="34" rx="17" fill="#fff" fill-opacity=".14"/><text x="298" y="172" text-anchor="middle">E = mc²</text>
+          <rect x="147" y="306" width="110" height="34" rx="17" fill="#fff" fill-opacity=".14" transform="translate(0,-6)"/><text x="202" y="334" text-anchor="middle" transform="translate(0,-6)">v = u + at</text>
+        </g>
+      </svg>
+    </section>
+
+    <section class="section" aria-labelledby="topics-title">
+      <div class="section-head">
+        <p class="eyebrow">หัวข้อฟิสิกส์</p>
+        <h2 id="topics-title">เลือกหัวข้อที่อยากเรียน</h2>
+      </div>
+      <div class="topic-grid">
+        <a class="topic-card" href="lesson.html"><span class="tile bg-primary-soft" aria-hidden="true">🚀</span><h3>กลศาสตร์</h3><p>การเคลื่อนที่ แรง และพลังงาน พื้นฐานที่สำคัญที่สุดของฟิสิกส์</p><span class="go">เริ่มเรียน →</span></a>
+        <a class="topic-card" href="lesson.html"><span class="tile bg-cyan-soft" aria-hidden="true">🌊</span><h3>คลื่นและเสียง</h3><p>เข้าใจคลื่นกล เสียง และปรากฏการณ์ที่เจอในชีวิตประจำวัน</p><span class="go">เริ่มเรียน →</span></a>
+        <a class="topic-card" href="lesson.html"><span class="tile bg-sun-soft" aria-hidden="true">⚡</span><h3>ไฟฟ้าและแม่เหล็ก</h3><p>วงจรไฟฟ้า สนามแม่เหล็ก และการเหนี่ยวนำ</p><span class="go">เริ่มเรียน →</span></a>
+        <a class="topic-card" href="lesson.html"><span class="tile bg-orange-soft" aria-hidden="true">🌡️</span><h3>ความร้อน</h3><p>อุณหภูมิ ความร้อน และทฤษฎีจลน์ของแก๊ส</p><span class="go">เริ่มเรียน →</span></a>
+        <a class="topic-card" href="lesson.html"><span class="tile bg-pink-soft" aria-hidden="true">💡</span><h3>แสงและทัศนูปกรณ์</h3><p>การสะท้อน การหักเห เลนส์ และกระจก</p><span class="go">เริ่มเรียน →</span></a>
+        <a class="topic-card" href="lesson.html"><span class="tile bg-green-soft" aria-hidden="true">⚛️</span><h3>ฟิสิกส์อะตอม</h3><p>โครงสร้างอะตอม ควอนตัม และนิวเคลียร์เบื้องต้น</p><span class="go">เริ่มเรียน →</span></a>
+      </div>
+    </section>
+
+    <section class="section alt" aria-labelledby="lab-title">
+      <div class="lab-feature">
+        <div>
+          <p class="eyebrow">แล็บจำลอง</p>
+          <h2 id="lab-title">ลองปรับค่าเอง<br>เห็นผลทันที</h2>
+          <p class="body">ปรับมุมยิงและความเร็วต้น แล้วดูวิถีโพรเจกไทล์เปลี่ยนไปแบบเรียลไทม์ เข้าใจสูตรจากการเล่นจริง ไม่ต้องท่องจำ</p>
+          <ul class="ticks">
+            <li>จำลองได้ทั้งกลศาสตร์ คลื่น และไฟฟ้า</li>
+            <li>แสดงสูตรและค่าที่คำนวณได้ทุกครั้ง</li>
+            <li>ใช้ได้ทั้งบนมือถือ แท็บเล็ต และคอมพิวเตอร์</li>
+          </ul>
+          <a class="btn btn-soft" href="lab.html">ลองแล็บเลย</a>
+        </div>
+        <div class="preview">
+          <svg viewBox="0 0 560 300" role="img" aria-label="ตัวอย่างแล็บ: วิถีโพรเจกไทล์ที่มุม 45 องศา ความเร็วต้น 20 เมตรต่อวินาที ไกลสุด 40.8 เมตร">
+            <rect width="560" height="300" fill="#1E1A5F"/>
+            <g stroke="#fff" stroke-opacity=".07"><path d="M60 0V300M120 0V300M180 0V300M240 0V300M300 0V300M360 0V300M420 0V300M480 0V300M0 50H560M0 100H560M0 150H560M0 200H560M0 250H560"/></g>
+            <rect y="240" width="560" height="60" fill="#fff" fill-opacity=".1"/><rect y="240" width="560" height="2" fill="#22D3EE"/>
+            <path d="M50 240 Q280 -20 510 240" fill="none" stroke="#FFC83D" stroke-width="3" stroke-dasharray="7 7" stroke-linecap="round"/>
+            <circle cx="280" cy="110" r="20" fill="#FFC83D" fill-opacity=".3"/><circle cx="280" cy="110" r="11" fill="#FFC83D"/>
+            <circle cx="50" cy="238" r="20" fill="#5B4BFF"/><rect x="50" y="231" width="52" height="14" rx="7" fill="#22D3EE" transform="rotate(-45 50 238)"/><circle cx="50" cy="238" r="6" fill="#fff"/>
+            <text x="500" y="236" font-size="24">🚩</text>
+            <rect x="16" y="16" width="290" height="32" rx="12" fill="#fff" fill-opacity=".14"/>
+            <text x="30" y="37" fill="#fff" font-size="13" font-weight="500" font-family="Prompt, sans-serif">θ = 45°   v₀ = 20 m/s   ไกลสุด 40.8 m</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="steps-title">
+      <div class="section-head">
+        <p class="eyebrow">วิธีเรียน</p>
+        <h2 id="steps-title">3 ขั้นตอน สนุกและจำได้นาน</h2>
+      </div>
+      <ol class="steps" style="list-style:none;margin:0;padding:0">
+        <li class="step"><span class="num" style="background:var(--primary)">1</span><h3>เรียนสั้น ๆ</h3><p>บทเรียน 5 นาที พร้อมภาพประกอบและสูตรสำคัญ</p></li>
+        <li class="step"><span class="num" style="background:var(--orange-ink)">2</span><h3>ลองในแล็บ</h3><p>ปรับค่าแล้วดูผลทันที เห็นภาพจริงของสูตร</p></li>
+        <li class="step"><span class="num" style="background:var(--green-dark)">3</span><h3>ทำควิซ รับ XP</h3><p>เก็บคะแนน เลเวล และเหรียญรางวัลทุกวัน</p></li>
+      </ol>
+    </section>
+
+    <div class="cta-wrap">
+      <section class="cta" aria-labelledby="cta-title">
+        <h2 id="cta-title">พร้อมเรียนฟิสิกส์ให้สนุกแล้วหรือยัง?</h2>
+        <p>สมัครฟรี เริ่มเรียนได้ทันที ไม่ต้องใช้บัตรเครดิต</p>
+        <a class="btn btn-sun" href="dashboard.html">สมัครเรียนฟรี</a>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="brand">
+        <a class="logo" href="index.html"><span class="mark" aria-hidden="true">⚛️</span>PhysicsGo</a>
+        <p>เรียนฟิสิกส์ ม.ปลาย ให้สนุก ทำได้จริง และจำได้นาน</p>
+      </div>
+      <div class="footer-cols">
+        <div><h3>เรียนรู้</h3><a href="lesson.html">บทเรียน</a><a href="lab.html">แล็บจำลอง</a><a href="dashboard.html">ควิซ</a></div>
+        <div><h3>องค์กร</h3><a href="#">เกี่ยวกับเรา</a><a href="#">ติดต่อ</a></div>
+        <div><h3>ช่วยเหลือ</h3><a href="#">คำถามที่พบบ่อย</a><a href="#">นโยบายความเป็นส่วนตัว</a></div>
+      </div>
+    </div>
+    <hr>
+    <small>© 2026 PhysicsGo · สงวนลิขสิทธิ์</small>
+  </footer>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>

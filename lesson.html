@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ความเร่ง คืออะไร? – PhysicsGo</title>
+  <meta name="description" content="บทเรียนฟิสิกส์ ม.ปลาย เรื่องความเร่ง พร้อมสูตร a = (v − u) / t และตัวอย่าง">
+  <meta name="theme-color" content="#5B4BFF">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E⚛️%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">ข้ามไปยังเนื้อหา</a>
+  <div class="scrim"></div>
+  <div class="app">
+    <aside class="sidebar" id="sidebar" aria-label="เมนูแอป">
+      <a class="logo" href="index.html"><span class="mark" aria-hidden="true">⚛️</span>PhysicsGo</a>
+      <a class="side-link" href="dashboard.html"><span aria-hidden="true">🏠</span>แดชบอร์ด</a>
+      <a class="side-link" href="lesson.html" aria-current="page"><span aria-hidden="true">📚</span>บทเรียน</a>
+      <a class="side-link" href="lab.html"><span aria-hidden="true">🧪</span>แล็บจำลอง</a>
+      <a class="side-link" href="#"><span aria-hidden="true">📝</span>ควิซ</a>
+      <a class="side-link" href="#"><span aria-hidden="true">🏆</span>อันดับ</a>
+      <div class="user-card"><span class="avatar" aria-hidden="true">😎</span><div><strong>มิ้นท์</strong><span>เลเวล 5 · ม.5</span></div></div>
+    </aside>
+
+    <div>
+      <div class="app-topbar">
+        <button class="menu-btn" type="button" data-drawer-toggle aria-label="เปิดเมนู" aria-expanded="false" aria-controls="sidebar" style="display:inline-grid;place-items:center">☰</button>
+        <a class="logo" href="index.html"><span class="mark" aria-hidden="true">⚛️</span>PhysicsGo</a>
+        <span class="spacer"></span>
+        <span class="chip chip-orange"><span aria-hidden="true">🔥</span>7</span>
+      </div>
+
+      <main class="app-main" id="main">
+        <header class="page-head">
+          <div class="titles">
+            <h1>ความเร่ง คืออะไร?</h1>
+            <p class="crumbs">กลศาสตร์ › การเคลื่อนที่แนวตรง › บทที่ 3</p>
+          </div>
+          <div class="chips"><span class="chip chip-orange"><span aria-hidden="true">🔥</span>7 วัน</span><span class="chip chip-sun"><span aria-hidden="true">⚡</span>1,240 XP</span></div>
+        </header>
+
+        <div class="seg" role="progressbar" aria-valuenow="3" aria-valuemin="0" aria-valuemax="6" aria-label="บทที่ 3 จาก 6">
+          <i class="done"></i><i class="done"></i><i class="done"></i><i></i><i></i><i></i>
+        </div>
+
+        <div class="lesson-grid">
+          <div class="lesson-main">
+            <div class="car-ill" role="img" aria-label="ภาพรถสองคัน คันซ้ายหยุดนิ่ง v = 0 คันขวาเคลื่อนที่ v = 20 เมตรต่อวินาที ความเร่ง 4 เมตรต่อวินาทีกำลังสอง">
+              <span class="sun"></span><span class="road"></span>
+              <span class="lbl l">v = 0</span><span class="lbl r">v = 20 m/s</span>
+              <span class="accel">a = 4 m/s²  →</span>
+              <div class="car ghost"><span class="body"></span><span class="cabin"></span><span class="wheel"></span><span class="wheel"></span></div>
+              <div class="car now"><span class="body"></span><span class="cabin"></span><span class="wheel"></span><span class="wheel"></span></div>
+            </div>
+
+            <section class="card explain">
+              <h2>ความเร่งคืออะไร</h2>
+              <p>ความเร่ง คืออัตราการเปลี่ยนแปลงของความเร็วต่อเวลา ยิ่งความเร็วเปลี่ยนเร็วเท่าไร ความเร่งก็ยิ่งมากเท่านั้น ตัวอย่างเช่น รถที่เริ่มจากหยุดนิ่งแล้วเพิ่มความเร็วเป็น 20 m/s ใน 5 วินาที จะมีความเร่ง 4 m/s²</p>
+            </section>
+
+            <section class="formula" aria-label="สูตรสำคัญ">
+              <small>สูตรสำคัญ</small>
+              <strong>a = (v − u) / t</strong>
+              <p>a = ความเร่ง (m/s²) &nbsp; v = ความเร็วปลาย (m/s)<br>u = ความเร็วต้น (m/s) &nbsp; t = เวลา (s)</p>
+            </section>
+
+            <div class="tip"><span aria-hidden="true">💡</span><span>เคล็ดลับ: ถ้าความเร็วลดลง ความเร่งจะเป็นค่าลบ เรียกว่า ความหน่วง</span></div>
+          </div>
+
+          <aside class="card outline" aria-labelledby="outline-title">
+            <h2 id="outline-title">สารบัญบทเรียน</h2>
+            <div class="bar" role="progressbar" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100" aria-label="ความคืบหน้าของบท"><i style="--pct:50%"></i></div>
+            <ul>
+              <li class="done"><span class="item"><span class="st" aria-hidden="true">✓</span>ระยะทางและการกระจัด</span></li>
+              <li class="done"><span class="item"><span class="st" aria-hidden="true">✓</span>อัตราเร็วและความเร็ว</span></li>
+              <li class="current" aria-current="step"><span class="item"><span class="st" aria-hidden="true">▶</span>ความเร่ง</span></li>
+              <li class="locked"><span class="item"><span class="st" aria-hidden="true">🔒</span>สมการการเคลื่อนที่ <span class="sr-only">(ล็อกอยู่)</span></span></li>
+              <li class="locked"><span class="item"><span class="st" aria-hidden="true">🔒</span>การตกอย่างอิสระ <span class="sr-only">(ล็อกอยู่)</span></span></li>
+              <li class="locked"><span class="item"><span class="st" aria-hidden="true">🔒</span>ทดสอบท้ายบท <span class="sr-only">(ล็อกอยู่)</span></span></li>
+            </ul>
+            <div class="actions">
+              <a class="btn btn-soft btn-block" href="lab.html">🧪 ลองในแล็บ</a>
+              <a class="btn btn-primary btn-block" href="dashboard.html">ถัดไป →</a>
+            </div>
+          </aside>
+        </div>
+      </main>
+    </div>
+  </div>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
